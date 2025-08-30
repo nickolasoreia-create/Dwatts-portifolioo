@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dwatts Resistências Elétricas - Especialistas em Soluções Industriais</title>
+<meta name="description" content="DWATTS oferece resistências elétricas, aquecedores industriais e controles de temperatura, atendendo todo o Brasil com qualidade e confiabilidade.">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="  https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css  ">
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Roboto', sans-serif; background:#fff; color:#333; }
+html { scroll-behavior: smooth; }
+/* Header */
+header { position:sticky; top:0; background:#0a3d62; color:white; padding:20px; text-align:center; z-index:1000; box-shadow:0 2px 10px rgba(0,0,0,0.2);}
+header h1 { font-size:2em; }
+nav { margin-top:10px; }
+nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; transition:0.3s;}
+nav a:hover { text-decoration:underline;}
+/* Hero */
+.hero {
+    display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+    padding:60px 20px; background:#0a3d62; color:white; min-height:85vh; position:relative;
+}
+#particles-js { position:absolute; width:100%; height:100%; top:0; left:0; z-index:0; }
+.hero-left, .hero-right { position:relative; z-index:2; }
+.hero-left { flex:1; min-width:300px; max-width:600px; text-align:center; }
+/* Fade-in hero e cards */
+.fade-in { opacity:0; transform:translateY(20px); animation:fadeInUp 1s forwards; }
+.fade-in-delay { animation-delay:0.3s; }
+.fade-in-delay2 { animation-delay:0.6s; }
+@keyframes fadeInUp { to { opacity:1; transform:translateY(0); } }
+/* Scroll fade para seções */
+.scroll-fade { opacity:0; transform:translateY(20px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.scroll-fade.visible { opacity:1; transform:translateY(0); }
+/* Botão Fale Conosco - MAIOR E MAIS BRANCO */
+@keyframes gradientShift { 0% { background-position:0% 50%; } 50% { background-position:100% 50%; } 100% { background-position:0% 50%; } }
+.hero-left .btn {
+    display: inline-block;
+    margin: 25px 10px;
+    background: linear-gradient(90deg, #ffffff, #f8f9fa, #ffffff);
+    background-size: 200% 200%;
+    color:#0a3d62;
+    padding:20px 40px;
+    font-weight:bold;
+    font-size: 1.2em;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    text-decoration:none;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    min-width: 250px;
+}
+.hero-left .btn i { margin-right:15px; vertical-align:middle; font-size: 1.3em; }
+.hero-left .btn:hover { 
+    transform:scale(1.05); 
+    animation:gradientShift 3s ease infinite; 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    color: #0a3d62;
+}
+.hero-left .btn.whatsapp {
+    background: linear-gradient(90deg, #25D366, #128C7E, #25D366);
+    color: white;
+}
+.hero-left .btn.whatsapp:hover {
+    color: white;
+}
+/* Cards horizontal - MAIORES E MAIS BRANCOS */
+.cards-horizontal { 
+    display:flex; 
+    flex-wrap:wrap; 
+    justify-content:center; 
+    gap:25px; 
+    margin-top:40px; 
+}
+.card { 
+    background:rgba(255,255,255,0.95); 
+    color:#0a3d62; 
+    border-radius:12px; 
+    padding:25px 20px; 
+    text-align:center; 
+    width:200px; 
+    box-shadow:0 8px 20px rgba(0,0,0,0.15); 
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    border: 2px solid rgba(255,255,255,0.3);
+}
+.card:hover { 
+    transform: translateY(-12px) scale(1.03); 
+    box-shadow:0 15px 35px rgba(0,0,0,0.25); 
+    background: white;
+}
+.card i { 
+    font-size:2.5em; 
+    margin-bottom:15px; 
+    transition: transform 0.4s ease; 
+    color: #0a3d62;
+}
+.card:hover i { 
+    transform: rotateY(360deg) scale(1.2); 
+    color: #0a3d62;
+}
+.card p { 
+    font-weight:bold; 
+    font-size: 1.1em;
+}
+/* Hero right image - MELHORIAS NAS IMAGENS */
+.hero-right { flex:1; min-width:300px; max-width:600px; display:flex; justify-content:center; align-items:center; }
+.hero-right .image-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+}
+.image-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.5);
+    transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    border: 3px solid rgba(255,255,255,0.2);
+}
+.image-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, rgba(255,255,255,0.1), rgba(10,61,98,0.3));
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    z-index: 2;
+}
+.image-container:hover::before { opacity: 1; }
+.hero-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity:0;
+    transform: translateY(25px) scale(0.95);
+    animation: fadeInUpImage 1.2s forwards;
+    transition: all 0.7s ease;
+}
+.image-container:hover img { 
+    transform: scale(1.1) rotateZ(3deg); 
+}
+.image-container:hover {
+    transform: translateY(-18px) rotateX(6deg) rotateY(6deg);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+}
+/* Overlay com informações da imagem */
+.image-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.9));
+    color: white;
+    padding: 20px;
+    transform: translateY(100%);
+    transition: transform 0.5s ease;
+    z-index: 3;
+}
+.image-container:hover .image-overlay { transform: translateY(0); }
+.image-overlay h4 { 
+    font-size: 1.2em; 
+    font-weight: 700; 
+    margin-bottom: 8px; 
+}
+.image-overlay p { 
+    font-size: 1em; 
+    opacity: 0.95; 
+}
+@keyframes fadeInUpImage { to { opacity:1; transform:translateY(0) scale(1); } }
+/* Hero Title e Texto - MAIS BRANCOS E DESTACADOS */
+.hero-left h2 {
+    font-size: 2.8em;
+    margin-bottom: 25px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    color: white;
+    line-height: 1.3;
+}
+.hero-left p {
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    text-shadow: 0 1px 5px rgba(0,0,0,0.2);
+    color: rgba(255,255,255,0.95);
+    line-height: 1.6;
+}
+/* DELIVERY SECTION - NOVA CONFIGURAÇÃO MELHORADA */
+#delivery {
+    position: relative;
+    min-height: 80vh;
+    overflow: hidden;
+    background: linear-gradient(135deg, #0a3d62 0%, #1e5799 50%, #2989d8 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+}
+.delivery-hero {
+    max-width: 1200px;
+    width: 100%;
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+/* Imagem do entregador - MUITO MAIOR E MAIS IMPACTANTE */
+.delivery-image-hero {
+    position: relative;
+    height: 500px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+}
+.delivery-image-hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(1.1) contrast(1.1);
+    transition: all 0.8s ease;
+}
+.delivery-image-hero:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.2) contrast(1.2);
+}
+/* Efeito de brilho na imagem */
+.delivery-image-hero::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.2) 50%, transparent 70%);
+    transform: rotate(45deg);
+    opacity: 0;
+    transition: all 0.8s ease;
+}
+.delivery-image-hero:hover::after {
+    opacity: 1;
+    animation: shine 1.5s ease-in-out;
+}
+@keyframes shine {
+    0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+    100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+}
+/* Conteúdo de texto sobrepondo */
+.delivery-content {
+    position: relative;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    border: 1px solid rgba(255,255,255,0.3);
+    margin-left: -80px; /* Sobrepõe a imagem */
+    transform: translateY(0);
+    transition: all 0.6s ease;
+}
+.delivery-content:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.3);
+}
+.delivery-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    color: #0a3d62;
+    font-size: 2.2em;
+    font-weight: 700;
+}
+.delivery-title i {
+    font-size: 1.2em;
+    color: #ffd700;
+    animation: bounce 2s infinite;
+}
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-10px); }
+    60% { transform: translateY(-5px); }
+}
+.delivery-description {
+    font-size: 1.2em;
+    line-height: 1.7;
+    color: #333;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+/* Ícones de benefícios - mais elegantes */
+.delivery-benefits {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    background: rgba(10, 61, 98, 0.05);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border-left: 4px solid #ffd700;
+}
+.benefit-item:hover {
+    background: rgba(10, 61, 98, 0.1);
+    transform: translateX(5px);
+}
+.benefit-item i {
+    font-size: 1.5em;
+    color: #0a3d62;
+    min-width: 30px;
+    transition: all 0.3s ease;
+}
+.benefit-item:hover i {
+    color: #ffd700;
+    transform: scale(1.2) rotateY(360deg);
+}
+.benefit-item p {
+    font-weight: 600;
+    color: #0a3d62;
+    margin: 0;
+}
+/* Partículas flutuantes na seção */
+.delivery-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    opacity: 0.1;
+}
+.particle {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: white;
+    border-radius: 50%;
+    animation: float 6s ease-in-out infinite;
+}
+.particle:nth-child(1) { top: 20%; left: 10%; animation-delay: 0s; }
+.particle:nth-child(2) { top: 60%; left: 80%; animation-delay: 1s; }
+.particle:nth-child(3) { top: 80%; left: 20%; animation-delay: 2s; }
+.particle:nth-child(4) { top: 40%; left: 90%; animation-delay: 3s; }
+.particle:nth-child(5) { top: 10%; left: 70%; animation-delay: 4s; }
+@keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(180deg); }
+}
+/* Contact Box */
+.contact-box { 
+    background:#0a3d62; color:white; text-align:center; padding:40px 20px; 
+    border-radius:10px; margin-top:40px; 
+    position: relative;
+    overflow: hidden;
+}
+.contact-box::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,215,0,0.1), transparent);
+    transition: left 1s ease;
+}
+.contact-box:hover::before { left: 100%; }
+.contact-box a { 
+    color:white; text-decoration:none; font-weight:bold; 
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 2;
+}
+.contact-box a:hover { 
+    transform: scale(1.05); 
+    text-decoration:underline;
+    color: #ffd700;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+.contact-box i { 
+    margin-right:8px; font-size:1.2em; vertical-align:middle;
+    transition: all 0.3s ease;
+}
+.contact-box a:hover i { 
+    transform: scale(1.2) rotateY(360deg);
+}
+/* Selos de Segurança */
+.security-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 40px 20px;
+    text-align: center;
+    margin: 40px 0;
+}
+.security-title {
+    color: #0a3d62;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+.security-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.security-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+.security-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+.security-card i {
+    font-size: 3em;
+    color: #0a3d62;
+    margin-bottom: 15px;
+}
+.security-card h3 {
+    color: #0a3d62;
+    margin-bottom: 10px;
+}
+/* Depoimentos */
+.testimonials-section {
+    padding: 60px 20px;
+    background: #0a3d62;
+    color: white;
+    text-align: center;
+}
+.testimonials-title {
+    font-size: 2em;
+    margin-bottom: 40px;
+    color: white;
+}
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.testimonial-card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: all 0.3s ease;
+}
+.testimonial-card:hover {
+    background: rgba(255,255,255,0.15);
+    transform: translateY(-5px);
+}
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+.testimonial-author {
+    font-weight: bold;
+    color: #ffd700;
+}
+/* FAQ */
+.faq-section {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.faq-title {
+    text-align: center;
+    color: #0a3d62;
+    margin-bottom: 40px;
+    font-size: 2em;
+}
+.faq-item {
+    background: #f1f2f6;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+.faq-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.faq-question {
+    padding: 20px;
+    background: #0a3d62;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.faq-answer {
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+.faq-answer.open {
+    padding: 20px;
+    max-height: 500px;
+}
+/* ORÇAMENTO CORRIGIDO */
+.orcamento-section {
+    padding: 60px 20px;
+    background: #f8f9fa;
+}
+.orcamento-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+.orcamento-header h2 {
+    color: #0a3d62;
+    font-size: 2.5em;
+    margin-bottom: 15px;
+}
+.orcamento-header p {
+    color: #666;
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 0 auto;
+}
+.orcamento-form {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 50px rgba(10, 61, 98, 0.15);
+    border: 1px solid rgba(10, 61, 98, 0.05);
+    max-width: 600px;
+    margin: 0 auto;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #0a3d62;
+}
+.form-control {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e1e8ed;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+}
+.form-control:focus {
+    border-color: #0a3d62;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(10, 61, 98, 0.1);
+}
+.form-control::placeholder {
+    color: #aaa;
+}
+.btn-submit {
+    width: 100%;
+    background: linear-gradient(135deg, #0a3d62 0%, #1e5799 100%);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(10, 61, 98, 0.3);
+}
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(10, 61, 98, 0.4);
+}
+.btn-submit i {
+    margin-right: 10px;
+}
+.resultado {
+    text-align: center;
+    font-weight: bold;
+    color: #ffd700;
+    margin-top: 30px;
+    font-size: 1.1em;
+}
+/* Footer */
+footer { background:#0a3d62; color:white; text-align:center; padding:30px 20px; margin-top:40px; }
+/* MELHORIAS ADICIONAIS */
+/* Smooth scrolling melhorado */
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+/* Loading shimmer para imagens */
+@keyframes shimmer {
+    0% { background-position: -200px 0; }
+    100% { background-position: calc(200px + 100%) 0; }
+}
+.loading-shimmer {
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200px 100%;
+    animation: shimmer 1.5s infinite;
+}
+/* Indicador de progresso de scroll */
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, #ffd700, #ffc107);
+    z-index: 9999;
+    transition: width 0.1s ease;
+}
+/* Melhorias de acessibilidade */
+a:focus, button:focus, .btn:focus {
+    outline: 3px solid #ffd700;
+    outline-offset: 2px;
+}
+/* Hover effects nos títulos */
+h2 {
+    transition: all 0.3s ease;
+}
+h2:hover {
+    color: #ffd700;
+    transform: translateX(5px);
+}
+/* RESPONSIVIDADE MELHORADA */
+@media(max-width:1024px){
+    .delivery-hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+    .delivery-content {
+        margin-left: 0;
+        margin-top: -60px;
+        position: relative;
+        z-index: 10;
+    }
+    .delivery-image-hero {
+        height: 350px;
+    }
+    .delivery-benefits {
+        grid-template-columns: 1fr;
+    }
+    .security-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-left h2 {
+        font-size: 2.3em;
+    }
+    .hero-left p {
+        font-size: 1.1em;
+    }
+    .orcamento-form {
+        padding: 30px;
+        max-width: 100%;
+    }
+}
+@media(max-width:768px){
+    .hero { 
+        flex-direction:column; 
+        padding: 40px 15px;
+        min-height: 80vh;
+    }
+    .hero-left, .hero-right { max-width:100%; }
+    .cards-horizontal { flex-direction:column; align-items:center; }
+    .card { width:90%; }
+    .hero-right img { width: 280px; height: 200px; }
+    .image-gallery { flex-direction: column; align-items: center; }
+    #delivery {
+        min-height: 70vh;
+        padding: 40px 15px;
+    }
+    .delivery-hero {
+        gap: 30px;
+    }
+    .delivery-image-hero {
+        height: 280px;
+    }
+    .delivery-content {
+        padding: 25px;
+        margin-top: -40px;
+    }
+    .delivery-title {
+        font-size: 1.8em;
+    }
+    .delivery-description {
+        font-size: 1.1em;
+    }
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+    }
+    .faq-section {
+        padding: 40px 15px;
+    }
+    .hero-left h2 {
+        font-size: 2em;
+    }
+    .hero-left .btn {
+        min-width: 220px;
+        padding: 18px 30px;
+        font-size: 1.1em;
+        margin: 15px 5px;
+    }
+    .orcamento-form {
+        padding: 25px;
+        max-width: 100%;
+    }
+}
+@media(max-width:480px){
+    .hero-right img { width: 250px; height: 180px; }
+    .delivery-image-hero {
+        height: 250px;
+    }
+    .delivery-content {
+        padding: 20px;
+        margin-top: -30px;
+    }
+    .delivery-title {
+        font-size: 1.5em;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .delivery-description {
+        font-size: 1em;
+    }
+    .benefit-item {
+        padding: 12px;
+    }
+    .security-card {
+        padding: 20px;
+    }
+    .testimonial-card {
+        padding: 20px;
+    }
+    .hero-left h2 {
+        font-size: 1.8em;
+    }
+    .hero-left p {
+        font-size: 1em;
+    }
+    .hero-left .btn {
+        min-width: 100%;
+        padding: 16px 20px;
+        font-size: 1em;
+        margin: 12px 0;
+    }
+    .cards-horizontal {
+        gap: 15px;
+    }
+    .card {
+        width: 95%;
+        padding: 20px 15px;
+    }
+    .orcamento-form {
+        padding: 20px;
+        max-width: 100%;
+    }
+}
+
+/* Estilos para a nova página de produtos */
+#products {
+    padding: 80px 20px;
+    background: #f8f9fa;
+    min-height: 100vh;
+}
+
+.products-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.products-header h2 {
+    color: #0a3d62;
+    font-size: 2.8em;
+    margin-bottom: 20px;
+}
+
+.products-header p {
+    color: #666;
+    font-size: 1.2em;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.product-image {
+    height: 220px;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.1);
+}
+
+.product-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #0a3d62;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.product-content {
+    padding: 25px;
+}
+
+.product-content h3 {
+    color: #0a3d62;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+}
+
+.product-content p {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.product-features {
+    margin-bottom: 25px;
+}
+
+.product-features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.product-features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+}
+
+.product-features li:last-child {
+    border-bottom: none;
+}
+
+.product-features li i {
+    color: #0a3d62;
+    margin-right: 10px;
+    min-width: 20px;
+}
+
+.product-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-product {
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-details {
+    background: #0a3d62;
+    color: white;
+    border: 2px solid #0a3d62;
+}
+
+.btn-details:hover {
+    background: transparent;
+    color: #0a3d62;
+    transform: translateY(-3px);
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    color: white;
+    border: 2px solid #25D366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-whatsapp i {
+    margin-right: 8px;
+}
+
+.btn-whatsapp:hover {
+    background: transparent;
+    color: #25D366;
+    transform: translateY(-3px);
+}
+
+/* Estilos para a seção de categorias */
+.categories-section {
+    padding: 80px 20px;
+    background: white;
+    text-align: center;
+}
+
+.categories-title {
+    color: #0a3d62;
+    font-size: 2.5em;
+    margin-bottom: 50px;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category-card {
+    background: #f8f9fa;
+    padding: 40px 20px;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+.category-card:hover {
+    background: #0a3d62;
+    color: white;
+    transform: translateY(-10px);
+    border-color: #ffd700;
+}
+
+.category-card i {
+    font-size: 3em;
+    margin-bottom: 20px;
+    color: #0a3d62;
+    transition: all 0.3s ease;
+}
+
+.category-card:hover i {
+    color: #ffd700;
+    transform: scale(1.2);
+}
+
+.category-card h3 {
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+/* Estilos para a seção de destaques */
+.highlights-section {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #0a3d62 0%, #1e5799 100%);
+    color: white;
+    text-align: center;
+}
+
+.highlights-title {
+    font-size: 2.5em;
+    margin-bottom: 50px;
+}
+
+.highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.highlight-card {
+    background: rgba(255,255,255,0.1);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: all 0.3s ease;
+}
+
+.highlight-card:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-10px);
+}
+
+.highlight-card i {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #ffd700;
+}
+
+.highlight-card h3 {
+    font-size: 1.4em;
+    margin-bottom: 15px;
+}
+
+.highlight-card p {
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+@media(max-width:768px){
+    #products {
+        padding: 60px 15px;
+    }
+    
+    .products-header h2 {
+        font-size: 2.2em;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .categories-section, .highlights-section {
+        padding: 60px 15px;
+    }
+    
+    .categories-title, .highlights-title {
+        font-size: 2em;
+    }
+}
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+<header>
+    <h1>Dwatts Resistências Elétricas</h1>
+    <nav>
+        <a href="#home">Início</a>
+        <a href="#products">Produtos</a>
+        <a href="#delivery">Entregas</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#contact">Contato</a>
+    </nav>
+</header>
+<section id="home" class="hero scroll-fade">
+    <div id="particles-js"></div>
+    <div class="hero-left fade-in">
+        <h2>Especialistas em Resistências Elétricas Industriais</h2>
+        <p>DWATTS oferece resistências elétricas, aquecedores industriais e controles de temperatura, atendendo todo o Brasil com qualidade e confiabilidade.</p>
+        <a href="https://wa.me/5511987528544  " class="btn fade-in-delay whatsapp">
+            <i class="fab fa-whatsapp"></i> Fale conosco
+        </a>
+        <a href="#orcamento" class="btn fade-in-delay">
+            <i class="fa fa-calculator"></i> Solicitar Orçamento
+        </a>
+        <div class="cards-horizontal">
+            <div class="card fade-in-delay2"><i class="fa fa-cogs"></i><p>Qualidade</p></div>
+            <div class="card fade-in-delay2"><i class="fa fa-shield-alt"></i><p>Segurança</p></div>
+            <div class="card fade-in-delay2"><i class="fa fa-users"></i><p>Equipe</p></div>
+            <div class="card fade-in-delay2"><i class="fa fa-truck"></i><p>Entrega</p></div>
+        </div>
+    </div>
+    <div class="hero-right fade-in">
+        <div class="image-gallery">
+            <div class="image-container">
+                <img src="mica.jpg" alt="Resistências Mica Dwatts" class="loading-shimmer">
+                <div class="image-overlay">
+                    <h4>Resistências Mica</h4>
+                    <p>Alta durabilidade e precisão térmica</p>
+                </div>
+            </div>
+            <div class="image-container">
+                <img src="tubulares.jpg" alt="Resistências Tubulares Dwatts" class="loading-shimmer">
+                <div class="image-overlay">
+                    <h4>Resistências Tubulares</h4>
+                    <p>Soluções versáteis para indústria</p>
+                </div>
+            </div>
+            <div class="image-container">
+                <img src="ceramica.jpg" alt="Resistências Cerâmicas Dwatts" class="loading-shimmer">
+                <div class="image-overlay">
+                    <h4>Resistências Cerâmicas</h4>
+                    <p>Alta resistência térmica</p>
+                </div>
+            </div>
+            <div class="image-container">
+                <img src="cartucho.jpg" alt="Resistências Cartucho Dwatts" class="loading-shimmer">
+                <div class="image-overlay">
+                    <h4>Resistências Cartucho</h4>
+                    <p>Soluções compactas e eficientes</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Nova página de produtos -->
+<section id="products" class="scroll-fade">
+    <div class="products-header">
+        <h2>Nossos Produtos</h2>
+        <p>Soluções elétricas de alta qualidade para atender todas as necessidades industriais</p>
+    </div>
+    
+    <div class="products-grid">
+        <!-- Produto 1 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="mica.jpg" alt="Resistências Mica">
+                <div class="product-badge">Mais Vendido</div>
+            </div>
+            <div class="product-content">
+                <h3>Resistências Mica</h3>
+                <p>Ideais para aplicações que exigem alta durabilidade e precisão térmica em ambientes industriais.</p>
+                <div class="product-features">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Alta resistência térmica</li>
+                        <li><i class="fas fa-check-circle"></i> Baixa manutenção</li>
+                        <li><i class="fas fa-check-circle"></i> Instalação fácil</li>
+                        <li><i class="fas fa-check-circle"></i> Personalizável</li>
+                    </ul>
+                </div>
+                <div class="product-actions">
+                    <a href="#orcamento" class="btn-product btn-details">Detalhes</a>
+                    <a href="https://wa.me/5511987528544" class="btn-product btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Orçamento
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Produto 2 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="tubulares.jpg" alt="Resistências Tubulares">
+            </div>
+            <div class="product-content">
+                <h3>Resistências Tubulares</h3>
+                <p>Soluções versáteis e eficientes para aquecimento de líquidos, gases e superfícies.</p>
+                <div class="product-features">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Diversas dimensões</li>
+                        <li><i class="fas fa-check-circle"></i> Alta eficiência energética</li>
+                        <li><i class="fas fa-check-circle"></i> Resistentes à corrosão</li>
+                        <li><i class="fas fa-check-circle"></i> Fácil integração</li>
+                    </ul>
+                </div>
+                <div class="product-actions">
+                    <a href="#orcamento" class="btn-product btn-details">Detalhes</a>
+                    <a href="https://wa.me/5511987528544" class="btn-product btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Orçamento
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Produto 3 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="ceramica.jpg" alt="Resistências Cerâmicas">
+                <div class="product-badge">Novidade</div>
+            </div>
+            <div class="product-content">
+                <h3>Resistências Cerâmicas</h3>
+                <p>Projetadas para aplicações de alta temperatura com máxima segurança e eficiência.</p>
+                <div class="product-features">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Temperaturas extremas</li>
+                        <li><i class="fas fa-check-circle"></i> Isolamento térmico superior</li>
+                        <li><i class="fas fa-check-circle"></i> Longa vida útil</li>
+                        <li><i class="fas fa-check-circle"></i> Resistentes a choques térmicos</li>
+                    </ul>
+                </div>
+                <div class="product-actions">
+                    <a href="#orcamento" class="btn-product btn-details">Detalhes</a>
+                    <a href="https://wa.me/5511987528544" class="btn-product btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Orçamento
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Produto 4 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="cartucho.jpg" alt="Resistências Cartucho">
+            </div>
+            <div class="product-content">
+                <h3>Resistências Cartucho</h3>
+                <p>Soluções compactas e eficientes para aquecimento direto em moldes e máquinas.</p>
+                <div class="product-features">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Design compacto</li>
+                        <li><i class="fas fa-check-circle"></i> Aquecimento rápido</li>
+                        <li><i class="fas fa-check-circle"></i> Alta densidade de potência</li>
+                        <li><i class="fas fa-check-circle"></i> Fácil substituição</li>
+                    </ul>
+                </div>
+                <div class="product-actions">
+                    <a href="#orcamento" class="btn-product btn-details">Detalhes</a>
+                    <a href="https://wa.me/5511987528544" class="btn-product btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Orçamento
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Produto 5 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="termopar.jpg" alt="Termopar">
+            </div>
+            <div class="product-content">
+                <h3>Termopar</h3>
+                <p>Sensores de temperatura de alta precisão para medição em processos industriais.</p>
+                <div class="product-features">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Alta precisão de medição</li>
+                        <li><i class="fas fa-check-circle"></i> Amplas faixas de temperatura</li>
+                        <li><i class="fas fa-check-circle"></i> Diversos tipos e materiais</li>
+                        <li><i class="fas fa-check-circle"></i> Resposta rápida</li>
+                    </ul>
+                </div>
+                <div class="product-actions">
+                    <a href="#orcamento" class="btn-product btn-details">Detalhes</a>
+                    <a href="https://wa.me/5511987528544" class="btn-product btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Orçamento
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Produto 6 -->
+        <div class="product-card">
+            <div class="product-image">
+                <img src="tambor.jpg" alt="Resistência de Tambor">
+            </div>
+            <div class="product-content">
+                <h3>Resistência de Tambor</h3>
+                <p>Resistências especializadas para aquecimento de tambores industriais, garantindo temperatura uniforme e controle preciso.</p>
+                <div class="product-features">
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Aquecimento uniforme</li>
+                        <li><i class="fas fa-check-circle"></i> Controle de temperatura preciso</li>
+                        <li><i class="fas fa-check-circle"></i> Diversas potências disponíveis</li>
+                        <li><i class="fas fa-check-circle"></i> Instalação personalizada</li>
+                    </ul>
+                </div>
+                <div class="product-actions">
+                    <a href="#orcamento" class="btn-product btn-details">Detalhes</a>
+                    <a href="https://wa.me/5511987528544" class="btn-product btn-whatsapp">
+                        <i class="fab fa-whatsapp"></i> Orçamento
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Categorias de produtos -->
+<section class="categories-section scroll-fade">
+    <h2 class="categories-title">Categorias de Produtos</h2>
+    <div class="categories-grid">
+        <div class="category-card">
+            <i class="fas fa-bolt"></i>
+            <h3>Resistências Elétricas</h3>
+            <p>Soluções para todos os tipos de aquecimento industrial</p>
+        </div>
+        <div class="category-card">
+            <i class="fas fa-thermometer-half"></i>
+            <h3>Sensores de Temperatura</h3>
+            <p>Medição precisa com termopares e outros sensores</p>
+        </div>
+        <div class="category-card">
+            <i class="fas fa-drum"></i>
+            <h3>Equipamentos Industriais</h3>
+            <p>Tambores e outros equipamentos para processos térmicos</p>
+        </div>
+        <div class="category-card">
+            <i class="fas fa-cogs"></i>
+            <h3>Personalizados</h3>
+            <p>Soluções sob medida para suas necessidades específicas</p>
+        </div>
+    </div>
+</section>
+
+<!-- Destaques -->
+<section class="highlights-section scroll-fade">
+    <h2 class="highlights-title">Por que Escolher a Dwatts?</h2>
+    <div class="highlights-grid">
+        <div class="highlight-card">
+            <i class="fas fa-medal"></i>
+            <h3>Qualidade Premium</h3>
+            <p>Todos os nossos produtos passam por rigorosos testes de qualidade antes da entrega</p>
+        </div>
+        <div class="highlight-card">
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Entrega Rápida</h3>
+            <p>Garantimos entregas ágeis para todo o território nacional</p>
+        </div>
+        <div class="highlight-card">
+            <i class="fas fa-headset"></i>
+            <h3>Suporte Técnico</h3>
+            <p>Equipe especializada para auxiliar você em qualquer etapa</p>
+        </div>
+        <div class="highlight-card">
+            <i class="fas fa-tools"></i>
+            <h3>Personalização</h3>
+            <p>Adaptamos nossos produtos às suas necessidades específicas</p>
+        </div>
+    </div>
+</section>
+
+<!-- Selos de Segurança -->
+<section class="security-section scroll-fade">
+    <h2 class="security-title">Compromisso com a Qualidade e Segurança</h2>
+    <div class="security-grid">
+        <div class="security-card">
+            <i class="fas fa-certificate"></i>
+            <h3>Certificação ISO 9001</h3>
+            <p>Processos padronizados e qualidade garantida em todos os nossos produtos.</p>
+        </div>
+        <div class="security-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Testes Rigorosos</h3>
+            <p>Cada resistência passa por testes de qualidade antes de ser entregue.</p>
+        </div>
+        <div class="security-card">
+            <i class="fas fa-fire-extinguisher"></i>
+            <h3>Segurança Industrial</h3>
+            <p>Produtos desenvolvidos com as mais altas normas de segurança do setor.</p>
+        </div>
+    </div>
+</section>
+<section id="delivery" class="scroll-fade">
+    <!-- Partículas flutuantes -->
+    <div class="delivery-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    <div class="delivery-hero">
+        <!-- Imagem do entregador MUITO MAIOR -->
+        <div class="delivery-image-hero">
+            <img src="truck.jpg" alt="Entrega nacional Dwatts - Levamos qualidade até você" class="loading-shimmer">
+        </div>
+        <!-- Conteúdo sobrepondo elegantemente -->
+        <div class="delivery-content">
+            <h2 class="delivery-title">
+                <i class="fa fa-truck"></i>
+                Entregas para Todo o Brasil
+            </h2>
+            <p class="delivery-description">
+                Garantimos entregas rápidas e seguras para todos os estados do Brasil, levando nossos produtos de qualidade diretamente até você, com total confiança e excelência no atendimento.
+            </p>
+            <div class="delivery-benefits">
+                <div class="benefit-item">
+                    <i class="fa fa-map-marker-alt"></i>
+                    <p>Cobertura Nacional</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa fa-shipping-fast"></i>
+                    <p>Entrega Rápida</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa fa-shield-alt"></i>
+                    <p>Produtos Seguros</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa fa-clock"></i>
+                    <p>Pontualidade</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Depoimentos -->
+<section class="testimonials-section scroll-fade">
+    <h2 class="testimonials-title">O Que Nossos Clientes Dizem</h2>
+    <div class="testimonials-grid">
+        <div class="testimonial-card">
+            <p class="testimonial-text">"As resistências da Dwatts são extremamente confiáveis. Temos mais de 3 anos utilizando os produtos e nunca tivemos problemas. A entrega é pontual e o atendimento é excelente!"</p>
+            <p class="testimonial-author">- Carlos Silva, Indústria Metalúrgica ABC</p>
+        </div>
+        <div class="testimonial-card">
+            <p class="testimonial-text">"Solicitei um orçamento para resistências personalizadas e fiquei impressionado com a rapidez da resposta e a qualidade do produto final. Superou nossas expectativas!"</p>
+            <p class="testimonial-author">- Maria Oliveira, Fábrica de Plásticos XYZ</p>
+        </div>
+        <div class="testimonial-card">
+            <p class="testimonial-text">"A equipe técnica da Dwatts nos ajudou a otimizar o processo térmico da nossa linha de produção. O resultado foi uma redução de 15% no consumo de energia. Excelente parceria!"</p>
+            <p class="testimonial-author">- Roberto Santos, Indústria Automotiva Turbo</p>
+        </div>
+    </div>
+</section>
+<!-- ORÇAMENTO CORRIGIDO -->
+<section id="orcamento" class="orcamento-section scroll-fade">
+    <div class="orcamento-header">
+        <h2>Solicite seu Orçamento</h2>
+        <p>Preencha os dados abaixo e receba uma proposta personalizada em até 24 horas</p>
+    </div>
+    <div class="orcamento-form">
+        <form id="formOrcamento">
+            <div class="form-group">
+                <label for="nome">Nome Completo *</label>
+                <input type="text" id="nome" class="form-control" placeholder="Seu nome completo" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email *</label>
+                <input type="email" id="email" class="form-control" placeholder="seu@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="telefone">Telefone *</label>
+                <input type="tel" id="telefone" class="form-control" placeholder="(11) 99999-9999" required>
+            </div>
+            <div class="form-group">
+                <label for="tipoResistencia">Tipo de Resistência *</label>
+                <select id="tipoResistencia" class="form-control" required>
+                    <option value="">Selecione o tipo</option>
+                    <option value="mica">Resistência Mica</option>
+                    <option value="tubular">Resistência Tubular</option>
+                    <option value="ceramica">Resistência Cerâmica</option>
+                    <option value="cartucho">Resistência Cartucho</option>
+                    <option value="termopar">Termopar</option>
+                    <option value="tambor">Resistência de Tambor</option>
+                    <option value="outro">Outro (especificar)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="quantidade">Quantidade *</label>
+                <input type="number" id="quantidade" class="form-control" min="1" value="1" required>
+            </div>
+            <div class="form-group">
+                <label for="descricao">Descrição Técnica *</label>
+                <textarea id="descricao" class="form-control" placeholder="Ex: Resistência tubular de 300mm, 50W, 220V, rosca 1/2&quot;..." rows="4" required></textarea>
+            </div>
+            <button type="button" id="enviarOrcamento" class="btn-submit">
+                <i class="fas fa-paper-plane"></i>
+                Enviar Sistema
+            </button>
+        </form>
+        <p id="resultado" class="resultado"></p>
+    </div>
+</section>
+<!-- FAQ -->
+<section class="faq-section scroll-fade">
+    <h2 class="faq-title">Perguntas Frequentes</h2>
+    <div class="faq-item">
+        <div class="faq-question">
+            Qual o tempo de garantia dos produtos?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            <p>Todas as nossas resistências elétricas possuem garantia de 12 meses contra defeitos de fabricação. Além disso, oferecemos suporte técnico vitalício para todos os nossos clientes.</p>
+        </div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question">
+            Como é feito o processo de orçamento?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            <p>Nosso processo é simples: você descreve suas necessidades na seção de orçamento do site ou através do WhatsApp comercial. Nossa equipe técnica analisa as especificações e retorna com a proposta comercial em até 24 horas úteis.</p>
+        </div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question">
+            Vocês trabalham com resistências personalizadas?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            <p>Sim! A maioria dos nossos produtos são fabricados sob medida. Trabalhamos com diferentes materiais, dimensões, potências e tensões conforme a necessidade específica de cada cliente.</p>
+        </div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question">
+            Qual o prazo médio de entrega?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            <p>O prazo médio para resistências personalizadas é de 7 a 15 dias úteis, dependendo da complexidade do projeto. Para resistências padrão em estoque, o prazo é de 3 a 5 dias úteis.</p>
+        </div>
+    </div>
+    <div class="faq-item">
+        <div class="faq-question">
+            Como posso acompanhar meu pedido?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            <p>Após a confirmação do pedido, você receberá um código de rastreamento. Nosso time comercial também mantém contato constante durante todo o processo de fabricação e envio.</p>
+        </div>
+    </div>
+</section>
+<section id="contact" class="scroll-fade">
+    <h2 style="text-align:center; color:#0a3d62;">Contato</h2>
+    <div class="contact-box">
+        <p><i class="fab fa-whatsapp"></i> Telefone/WhatsApp: <a href="https://wa.me/5511987528544  " target="_blank">+55 11 98752-8544</a></p>
+        <p><i class="fab fa-instagram"></i> Instagram: <a href="https://www.instagram.com/dwatts_resistencia  " target="_blank">@dwatts_resistencia</a></p>
+    </div>
+</section>
+<footer>
+    <p>© 2025 Dwatts Resistências Elétricas</p>
+</footer>
+<!-- Chatbot Flutuante -->
+<div id="chatbotWidget" style="position:fixed; bottom:20px; right:20px; z-index:9999;">
+    <div id="chatbotButton" style="background:#0a3d62; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; box-shadow:0 4px 15px rgba(0,0,0,0.3); transition:all 0.3s ease;">
+        <i class="fas fa-comments" style="font-size:25px;"></i>
+    </div>
+    <div id="chatbotPopup" style="display:none; position:absolute; bottom:70px; right:0; background:white; border-radius:10px; width:320px; box-shadow:0 5px 25px rgba(0,0,0,0.2); border:1px solid #eee; overflow:hidden;">
+        <div style="background:#0a3d62; color:white; padding:15px; display:flex; align-items:center;">
+            <div style="background:white; color:#0a3d62; width:35px; height:35px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-right:10px;">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <div>
+                <h4 style="margin:0; font-size:16px;">Dwatts Assistente</h4>
+                <p style="margin:0; font-size:12px;">Online agora</p>
+            </div>
+            <button id="closeChatbot" style="background:none; border:none; color:white; margin-left:auto; cursor:pointer;">×</button>
+        </div>
+        <div id="chatbotMessages" style="height:300px; padding:15px; overflow-y:auto; background:#f9f9f9;">
+            <div style="background:#0a3d62; color:white; padding:10px; border-radius:15px 15px 0 15px; margin-bottom:10px; max-width:80%; float:left; clear:both;">
+                Olá! 👋 Sou o assistente Dwatts. Como posso ajudar?
+            </div>
+            <div style="background:#e3f2fd; color:#333; padding:10px; border-radius:15px 15px 15px 0; margin-bottom:10px; max-width:80%; float:right; clear:both; margin-left:auto;">
+                1. Orçamentos<br>2. Produtos<br>3. Entregas<br>4. Falar com humano
+            </div>
+        </div>
+        <div style="padding:10px; border-top:1px solid #eee; background:white;">
+            <div style="display:flex; gap:5px; margin-bottom:5px;">
+                <button onclick="chatbotResponse(1)" style="flex:1; background:#f1f2f6; border:none; padding:8px; border-radius:5px; font-size:12px;">Orçamentos</button>
+                <button onclick="chatbotResponse(2)" style="flex:1; background:#f1f2f6; border:none; padding:8px; border-radius:5px; font-size:12px;">Produtos</button>
+                <button onclick="chatbotResponse(3)" style="flex:1; background:#f1f2f6; border:none; padding:8px; border-radius:5px; font-size:12px;">Entregas</button>
+            </div>
+            <button onclick="chatbotResponse(4)" style="width:100%; background:#25D366; color:white; border:none; padding:10px; border-radius:5px; font-size:14px; font-weight:bold;">
+                <i class="fab fa-whatsapp"></i> Falar com especialista
+            </button>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js  "></script>
+<script>
+// Indicador de progresso de scroll
+window.addEventListener('scroll', () => {
+    const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+    const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const scrolled = (winScroll / height) * 100;
+    document.getElementById('scrollProgress').style.width = scrolled + '%';
+});
+// Ajuste de performance para partículas (mantendo configuração original)
+let particleCount = window.innerWidth < 768 ? 20 : 40;
+particlesJS("particles-js", {
+  "particles": {
+    "number": { "value": particleCount, "density": { "enable": true, "value_area": 800 } },
+    "color": { "value": "#ffffff" },
+    "shape": { "type": "circle" },
+    "opacity": { "value": 0.5, "random": true },
+    "size": { "value": 3, "random": true },
+    "line_linked": { 
+        "enable": window.innerWidth >= 768, 
+        "distance": 120, 
+        "color": "#ffffff", 
+        "opacity": 0.2, 
+        "width": 1 
+    },
+    "move": { "enable": true, "speed": 2, "random": true }
+  },
+  "interactivity": {
+    "events": { "onhover": { "enable": true, "mode": "grab" }, "onclick": { "enable": true, "mode": "push" } },
+    "modes": { "grab": { "distance": 140, "line_linked": { "opacity": 0.5 } }, "push": { "particles_nb": 4 } }
+  },
+  "retina_detect": true
+});
+// Scroll fade otimizado com Intersection Observer
+const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+};
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
+    });
+}, observerOptions);
+// Inicializar observadores
+document.addEventListener('DOMContentLoaded', () => {
+    // Observar elementos com scroll fade
+    const scrollElements = document.querySelectorAll('.scroll-fade');
+    scrollElements.forEach(el => observer.observe(el));
+    // Remover shimmer das imagens quando carregarem
+    const images = document.querySelectorAll('img.loading-shimmer');
+    images.forEach(img => {
+        img.addEventListener('load', function() {
+            this.classList.remove('loading-shimmer');
+        });
+        // Se a imagem já estiver carregada
+        if (img.complete) {
+            img.classList.remove('loading-shimmer');
+        }
+    });
+    // Funcionalidade do FAQ
+    const faqQuestions = document.querySelectorAll('.faq-question');
+    faqQuestions.forEach(question => {
+        question.addEventListener('click', () => {
+            const answer = question.nextElementSibling;
+            const isOpen = answer.classList.contains('open');
+            // Fecha todas as respostas
+            document.querySelectorAll('.faq-answer').forEach(ans => {
+                ans.classList.remove('open');
+            });
+            // Abre a resposta clicada, se estava fechada
+            if (!isOpen) {
+                answer.classList.add('open');
+            }
+        });
+    });
+});
+// Smooth scrolling para links de navegação
+document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+    });
+});
+// Performance: Pause animations quando a aba não está ativa
+document.addEventListener('visibilitychange', () => {
+    const animations = document.querySelectorAll('*');
+    if (document.hidden) {
+        animations.forEach(el => {
+            el.style.animationPlayState = 'paused';
+        });
+    } else {
+        animations.forEach(el => {
+            el.style.animationPlayState = 'running';
+        });
+    }
+});
+// Funcionalidade do novo orçamento
+document.getElementById('enviarOrcamento').addEventListener('click', function() {
+    const nome = document.getElementById('nome').value;
+    const email = document.getElementById('email').value;
+    const telefone = document.getElementById('telefone').value;
+    const tipoResistencia = document.getElementById('tipoResistencia').value;
+    const quantidade = document.getElementById('quantidade').value;
+    const descricao = document.getElementById('descricao').value;
+    if(!nome || !email || !telefone || !descricao) {
+        document.getElementById('resultado').textContent = 'Por favor, preencha todos os campos obrigatórios!';
+        return;
+    }
+    let mensagem = `NOVO ORÇAMENTO - DWATTS
+`;
+    mensagem += `Cliente: ${nome}
+`;
+    mensagem += `Email: ${email}
+`;
+    mensagem += `Telefone: ${telefone}
+`;
+    if(tipoResistencia) mensagem += `Tipo: ${document.getElementById('tipoResistencia').options[document.getElementById('tipoResistencia').selectedIndex].text}
+`;
+    mensagem += `Quantidade: ${quantidade}
+`;
+    mensagem += `Descrição técnica:
+${descricao}
+`;
+    mensagem += `Aguardando retorno com valores.`;
+    const whatsappLink = `https://wa.me/5511987528544?text=${encodeURIComponent(mensagem)}`;
+    window.open(whatsappLink, '_blank');
+    document.getElementById('resultado').textContent = 'Solicitação enviada! Nossa equipe entrará em contato em breve.';
+});
+// Funcionalidade do chatbot
+document.addEventListener('DOMContentLoaded', function() {
+    const chatbotButton = document.getElementById('chatbotButton');
+    const chatbotPopup = document.getElementById('chatbotPopup');
+    const closeChatbot = document.getElementById('closeChatbot');
+    chatbotButton.addEventListener('click', function() {
+        chatbotPopup.style.display = chatbotPopup.style.display === 'block' ? 'none' : 'block';
+    });
+    closeChatbot.addEventListener('click', function() {
+        chatbotPopup.style.display = 'none';
+    });
+    // Fecha ao clicar fora
+    document.addEventListener('click', function(e) {
+        if (!document.getElementById('chatbotWidget').contains(e.target)) {
+            chatbotPopup.style.display = 'none';
+        }
+    });
+});
+function chatbotResponse(option) {
+    const messages = document.getElementById('chatbotMessages');
+    const userMessages = [
+        "Quero fazer um orçamento",
+        "Quais produtos vocês oferecem?",
+        "Como funciona a entrega?",
+        "Quero falar com um especialista"
+    ];
+    const botResponses = [
+        "Para orçamentos, descreva suas necessidades na seção 'Orçamento' do site ou clique no botão abaixo para falar diretamente com nosso time comercial.",
+        "Trabalhamos com resistências elétricas mica, tubulares, cerâmicas, cartuchos e aquecedores industriais personalizados. Cada produto é fabricado sob medida para sua necessidade.",
+        "Entregamos para todo o Brasil com segurança e pontualidade. O prazo médio é de 3-7 dias úteis dependendo da região. Todos os produtos são embalados especialmente para transporte.",
+        "Encaminhando para nosso especialista..."
+    ];
+    // Adiciona mensagem do usuário
+    const userMsg = document.createElement('div');
+    userMsg.style.cssText = "background:#e3f2fd; color:#333; padding:10px; border-radius:15px 15px 15px 0; margin-bottom:10px; max-width:80%; float:right; clear:both; margin-left:auto;";
+    userMsg.innerHTML = userMessages[option-1];
+    messages.appendChild(userMsg);
+    // Adiciona resposta do bot
+    setTimeout(() => {
+        const botMsg = document.createElement('div');
+        botMsg.style.cssText = "background:#0a3d62; color:white; padding:10px; border-radius:15px 15px 0 15px; margin-bottom:10px; max-width:80%; float:left; clear:both;";
+        botMsg.innerHTML = botResponses[option-1];
+        messages.appendChild(botMsg);
+        messages.scrollTop = messages.scrollHeight;
+        // Se for opção 4, abre WhatsApp
+        if(option === 4) {
+            setTimeout(() => {
+                window.open('https://wa.me/5511987528544', '_blank');
+            }, 1000);
+        }
+    }, 1000);
+    messages.scrollTop = messages.scrollHeight;
+}
+</script>
+</body>
+</html>
